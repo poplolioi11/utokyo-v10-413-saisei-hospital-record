@@ -1,0 +1,37 @@
+{
+  "title": "濟生醫院記",
+  "series": "10.5281/zenodo.24345790",
+  "version": "0.1.1",
+  "source_doi": "10.5281/zenodo.24345791",
+  "source_zip_sha256": "02228f3ede4b4d96354dfb2bbe323f60ea3d29dcb493abcff70b9b5a5860278c",
+  "source_document_sha256": "ef3bd55937eec6b16e6ed3c12ca9f82cc34a08c70d54a7022f05ca5b5ff0d663",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "eb6023124d19d338d8994fd8660e590433367a4a7a54a04c9ae25755180d970d",
+      "page": 2,
+      "unit": "line-04R-c10",
+      "position": {
+        "old": [
+          12,
+          13
+        ],
+        "new": [
+          12,
+          13
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "擣",
+      "after": "搦",
+      "alternative": null,
+      "evidence": "右半兩組弓折與兩組點並列，左為扌，據圖改搦。原疑項另一字仍待核。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}
